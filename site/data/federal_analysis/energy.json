@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "id": "energy",
- "revision": "7168a5746118f0025442b1cecc4176d1d731df2599bf001636439a92a0591a5e",
+ "revision": "2e74589fdd6f93b347d37926acbbc333fcc677a03c7552cc560aae488b6b443f",
  "profile": {
   "id": "energy",
   "name": "Department of Energy",
@@ -38,23 +38,23 @@
     "web": {
      "group": "energy",
      "named_query": "(\"Helena Fu\" OR \"Department of Energy\") AI artificial intelligence superintelligence policy statements",
-     "last_success_on": "2026-11-18",
-     "age_days": 1,
-     "pending_named_queries": 1,
-     "group_pending_pages": 32
+     "last_success_on": "2026-12-02",
+     "age_days": 0,
+     "pending_named_queries": 0,
+     "group_pending_pages": 61
     },
     "x": {
-     "last_successful_cutoff": "2026-11-18T23:59:13.395293Z",
+     "last_successful_cutoff": "2026-12-02T09:30:21.381280Z",
      "pending_windows": 0,
-     "accounts_due_for_daily_check": 1
+     "accounts_due_for_daily_check": 0
     }
    }
   },
-  "n_statements": 186,
-  "n_labeled": 186,
+  "n_statements": 191,
+  "n_labeled": 191,
   "scores": {
    "ai_overall": 3.0,
-   "agi_pilled": 2.0,
+   "agi_pilled": 2.5,
    "x_risk": 3.0,
    "china_race": 3.0,
    "regulation": 2.0
@@ -75,18 +75,21 @@
     "label_count": 13
    },
    "agi_pilled": {
-    "score": 2.0,
-    "reason_a": "one_off_capped",
+    "score": 2.5,
+    "reason_a": "consistent",
     "reason_b": "consistent",
     "sids": [
+     "s191",
      "s178",
+     "s190",
+     "s188",
      "s77",
      "s93",
      "s102",
      "s104",
      "s125"
     ],
-    "label_count": 10
+    "label_count": 13
    },
    "x_risk": {
     "score": 3.0,
@@ -130,12 +133,12 @@
   },
   "summary": {
    "status": "complete",
-   "text": "The Department of Energy announced over $320 million in investments to advance the Genesis Mission’s artificial intelligence capabilities and launched a Genesis Mission Consortium as a public-private partnership. DOE describes the Genesis Mission as mobilizing its national laboratories, industry, and academia to build an integrated discovery platform and as using AI to accelerate discovery science, strengthen national security, and drive energy innovation. DOE has selected federal sites and released a request for information to explore AI data center and energy infrastructure development on DOE lands. DOE also reports work on AI safety and risk management, including testbeds for red teaming and a memorandum with the Department of Commerce and NIST on safety research, testing, and evaluation of advanced AI models and systems.",
+   "text": "The Department of Energy announced over $320 million in investments to advance the Genesis Mission’s artificial intelligence capabilities. DOE described the Genesis Mission as mobilizing its national laboratories, industry, and academia to build an integrated discovery platform, and in 2026 announced a Genesis Mission Consortium public-private partnership. DOE selected four sites for private-sector AI data center and energy generation projects and issued a request for information on possible use of DOE land for AI infrastructure. DOE reported collaborating on AI safety research, testing, and evaluation, including red-team testing and evaluation of AI risks.",
    "sids": [
     "s1",
-    "s9",
+    "s14",
     "s2",
-    "s162",
+    "s9",
     "s7",
     "s8",
     "s20",
@@ -143,28 +146,28 @@
    ],
    "sentences": [
     {
-     "text": "The Department of Energy announced over $320 million in investments to advance the Genesis Mission’s artificial intelligence capabilities and launched a Genesis Mission Consortium as a public-private partnership.",
+     "text": "The Department of Energy announced over $320 million in investments to advance the Genesis Mission’s artificial intelligence capabilities.",
      "sids": [
       "s1",
+      "s14"
+     ]
+    },
+    {
+     "text": "DOE described the Genesis Mission as mobilizing its national laboratories, industry, and academia to build an integrated discovery platform, and in 2026 announced a Genesis Mission Consortium public-private partnership.",
+     "sids": [
+      "s2",
       "s9"
      ]
     },
     {
-     "text": "DOE describes the Genesis Mission as mobilizing its national laboratories, industry, and academia to build an integrated discovery platform and as using AI to accelerate discovery science, strengthen national security, and drive energy innovation.",
-     "sids": [
-      "s2",
-      "s162"
-     ]
-    },
-    {
-     "text": "DOE has selected federal sites and released a request for information to explore AI data center and energy infrastructure development on DOE lands.",
+     "text": "DOE selected four sites for private-sector AI data center and energy generation projects and issued a request for information on possible use of DOE land for AI infrastructure.",
      "sids": [
       "s7",
       "s8"
      ]
     },
     {
-     "text": "DOE also reports work on AI safety and risk management, including testbeds for red teaming and a memorandum with the Department of Commerce and NIST on safety research, testing, and evaluation of advanced AI models and systems.",
+     "text": "DOE reported collaborating on AI safety research, testing, and evaluation, including red-team testing and evaluation of AI risks.",
      "sids": [
       "s20",
       "s30"
@@ -173,15 +176,15 @@
    ]
   },
   "topics": {
-   "other": 44.833,
+   "other": 45.833,
    "national security": 21.333,
-   "energy/data centers": 54.167,
+   "energy/data centers": 55.667,
    "China/competition": 23.333,
    "regulation": 16.0,
    "misuse (bio/cyber)": 0.5,
-   "AGI/transformative": 16.833,
+   "AGI/transformative": 18.833,
    "x-risk/loss of control": 1.0,
-   "jobs/economy": 8.0
+   "jobs/economy": 8.5
   },
   "regulation": {
    "status": "complete",
@@ -256,6 +259,11 @@
      "sids": [],
      "why": "No stance in the supplied evidence."
     },
+    "misuse": {
+     "stance": 0,
+     "sids": [],
+     "why": "No stance in the supplied evidence."
+    },
     "nuclear": {
      "stance": 0,
      "sids": [],
@@ -294,17 +302,11 @@
     "dc_ratepayers": {
      "stance": 0,
      "sids": [],
-     "why": "DOE praises ratepayer protection and company-funded energy infrastructure, but the supplied excerpts do not establish support for a rule requiring data centers to bear their power costs."
-    },
-    "misuse": {
-     "stance": 0,
-     "sids": [],
-     "why": "DOE describes risk research and weapons-related AI testing, but does not adopt or advocate rules requiring safeguards against AI weapons assistance in the supplied evidence."
+     "why": "DOE praises the Ratepayer Protection Pledge and company-funded energy infrastructure, but the supplied excerpts do not establish support for a rule requiring data centers to bear their power costs or limiting data-center-driven rate increases."
     }
    },
    "disputed": [
-    "dc_ratepayers",
-    "misuse"
+    "dc_ratepayers"
    ]
   }
  },
@@ -14064,6 +14066,401 @@
      }
     }
    }
+  },
+  {
+   "sid": "s187",
+   "date": "2026-09-01",
+   "url": "https://www.energy.gov/oe/articles/does-office-electricity-announces-115m-genesis-mission-project-meet-growing-electricity",
+   "text": "The U.S. Department of Energy’s (DOE) Office of Electricity (OE) today announced an $11.5 million research project led by Brookhaven National Laboratory (BNL) and supported by partner institutions through President Trump’s historic Genesis Mission . The project will develop advanced AI tools to help utilities plan and expand the electric grid faster and more affordably as electricity demand grows.",
+   "source_type": "official_statement",
+   "attribution": {
+    "kind": "institutional",
+    "speaker": "Department of Energy",
+    "organization_id": "energy",
+    "basis": "local_span",
+    "note": "Automated extraction; exact quote and attribution span matched the retrieved source."
+   },
+   "analysis": {
+    "status": "complete",
+    "a": {},
+    "b": {},
+    "topics": [
+     "energy/data centers"
+    ],
+    "confidence": {},
+    "escalated": [],
+    "models": {
+     "deepseek": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    "assessments": {
+     "ds_0": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:45.604751+00:00",
+      "generation_id": "gen-1796205925-MU4re5Nzu8cbNeOFI5J9"
+     },
+     "ds_1": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:53.726456+00:00",
+      "generation_id": "gen-1796205947-mXudFXeKjIIPufonzuhk"
+     },
+     "ds_2": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:06:23.858198+00:00",
+      "generation_id": "gen-1796205955-ZRsbRCbd2XKBT7mKvjQV"
+     }
+    }
+   }
+  },
+  {
+   "sid": "s188",
+   "date": "2026-10-08",
+   "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+   "text": "Energy Department Announces New Genesis Mission Awards to Advance Super Intelligence for Science Twelve newly selected Phase II and six Phase I projects to advance the frontiers of Super Intelligence (SI) for science, capping a first-year cohort of 297 projects across the Genesis Mission portfolio.",
+   "source_type": "official_statement",
+   "attribution": {
+    "kind": "institutional",
+    "speaker": "Department of Energy",
+    "organization_id": "energy",
+    "basis": "local_span",
+    "note": "Automated extraction; exact quote and attribution span matched the retrieved source."
+   },
+   "analysis": {
+    "status": "complete",
+    "a": {
+     "agi_pilled": 3
+    },
+    "b": {},
+    "topics": [
+     "AGI/transformative"
+    ],
+    "confidence": {
+     "agi_pilled": 3.0
+    },
+    "escalated": [
+     "agi_pilled"
+    ],
+    "models": {
+     "deepseek": "deepseek/deepseek-v4.1-flash-1017",
+     "sol": "openai/gpt-6.1-sol"
+    },
+    "assessments": {
+     "ds_0": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:45.604751+00:00",
+      "generation_id": "gen-1796205925-MU4re5Nzu8cbNeOFI5J9"
+     },
+     "ds_1": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:53.726456+00:00",
+      "generation_id": "gen-1796205947-mXudFXeKjIIPufonzuhk"
+     },
+     "ds_2": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:06:23.858198+00:00",
+      "generation_id": "gen-1796205955-ZRsbRCbd2XKBT7mKvjQV"
+     },
+     "sol": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "AGI/transformative"
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "assessed_at": "2026-12-02T10:06:29.333153+00:00",
+      "generation_id": "gen-1796205985-mIQhnaUuQfeLZffINgWU"
+     }
+    }
+   }
+  },
+  {
+   "sid": "s189",
+   "date": "2026-08-07",
+   "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+   "text": "By releasing models with open-weights, DOE seeks to galvanize the scientific and AI communities around shared infrastructure for science.",
+   "source_type": "official_statement",
+   "attribution": {
+    "kind": "institutional",
+    "speaker": "Department of Energy",
+    "organization_id": "energy",
+    "basis": "local_span",
+    "note": "Automated extraction; exact quote and attribution span matched the retrieved source."
+   },
+   "analysis": {
+    "status": "complete",
+    "a": {},
+    "b": {},
+    "topics": [
+     "other"
+    ],
+    "confidence": {},
+    "escalated": [],
+    "models": {
+     "deepseek": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    "assessments": {
+     "ds_0": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "other"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:45.604751+00:00",
+      "generation_id": "gen-1796205925-MU4re5Nzu8cbNeOFI5J9"
+     },
+     "ds_1": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "other"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:53.726456+00:00",
+      "generation_id": "gen-1796205947-mXudFXeKjIIPufonzuhk"
+     },
+     "ds_2": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "other"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:06:23.858198+00:00",
+      "generation_id": "gen-1796205955-ZRsbRCbd2XKBT7mKvjQV"
+     }
+    }
+   }
+  },
+  {
+   "sid": "s190",
+   "date": "2026-10-08",
+   "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+   "text": "Energy Department Launches Genesis Mission Graduate Fellowship to Advance American Scientific Leadership Inaugural fellowship program aims to build a robust domestic, Super Intelligence (SI)-ready scientific workforce through dual-competency training and research experiences at DOE National Labs and with industry partners.",
+   "source_type": "official_statement",
+   "attribution": {
+    "kind": "institutional",
+    "speaker": "Department of Energy",
+    "organization_id": "energy",
+    "basis": "local_span",
+    "note": "Automated extraction; exact quote and attribution span matched the retrieved source."
+   },
+   "analysis": {
+    "status": "complete",
+    "a": {
+     "agi_pilled": 3
+    },
+    "b": {},
+    "topics": [
+     "AGI/transformative",
+     "jobs/economy"
+    ],
+    "confidence": {
+     "agi_pilled": 2.67
+    },
+    "escalated": [
+     "agi_pilled"
+    ],
+    "models": {
+     "deepseek": "deepseek/deepseek-v4.1-flash-1017",
+     "sol": "openai/gpt-6.1-sol"
+    },
+    "assessments": {
+     "ds_0": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative",
+       "jobs/economy"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:45.604751+00:00",
+      "generation_id": "gen-1796205925-MU4re5Nzu8cbNeOFI5J9"
+     },
+     "ds_1": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:53.726456+00:00",
+      "generation_id": "gen-1796205947-mXudFXeKjIIPufonzuhk"
+     },
+     "ds_2": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 2
+      },
+      "topics": [
+       "AGI/transformative",
+       "jobs/economy"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:06:23.858198+00:00",
+      "generation_id": "gen-1796205955-ZRsbRCbd2XKBT7mKvjQV"
+     },
+     "sol": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "jobs/economy",
+       "AGI/transformative"
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "assessed_at": "2026-12-02T10:06:29.333153+00:00",
+      "generation_id": "gen-1796205985-mIQhnaUuQfeLZffINgWU"
+     }
+    }
+   }
+  },
+  {
+   "sid": "s191",
+   "date": "2026-11-25",
+   "url": "https://x.com/energy/status/2125469209543254063",
+   "text": "President Trump's Genesis Mission is harnessing the unmatched power of American Super Intelligence—accelerating breakthroughs and unlocking a future of LIMITLESS ENERGY.⚡️ https://t.co/aulucryvgL",
+   "source_type": "x",
+   "attribution": {
+    "kind": "institutional",
+    "speaker": "Department of Energy",
+    "basis": "verified_x_account",
+    "account": "energy",
+    "user_id": "166252256",
+    "organization_id": "energy"
+   },
+   "analysis": {
+    "status": "complete",
+    "a": {
+     "agi_pilled": 3
+    },
+    "b": {},
+    "topics": [
+     "AGI/transformative",
+     "energy/data centers"
+    ],
+    "confidence": {
+     "agi_pilled": 3.33
+    },
+    "escalated": [
+     "ai_overall",
+     "agi_pilled"
+    ],
+    "models": {
+     "deepseek": "deepseek/deepseek-v4.1-flash-1017",
+     "sol": "openai/gpt-6.1-sol"
+    },
+    "assessments": {
+     "ds_0": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative",
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:45.604751+00:00",
+      "generation_id": "gen-1796205925-MU4re5Nzu8cbNeOFI5J9"
+     },
+     "ds_1": {
+      "labels": {
+       "agi_pilled": 4,
+       "ai_overall": 4
+      },
+      "confidence": {
+       "agi_pilled": 4,
+       "ai_overall": 3
+      },
+      "topics": [
+       "AGI/transformative",
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:05:53.726456+00:00",
+      "generation_id": "gen-1796205947-mXudFXeKjIIPufonzuhk"
+     },
+     "ds_2": {
+      "labels": {
+       "agi_pilled": 3
+      },
+      "confidence": {
+       "agi_pilled": 3
+      },
+      "topics": [
+       "AGI/transformative",
+       "energy/data centers"
+      ],
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "assessed_at": "2026-12-02T10:06:23.858198+00:00",
+      "generation_id": "gen-1796205955-ZRsbRCbd2XKBT7mKvjQV"
+     },
+     "sol": {
+      "labels": {},
+      "confidence": {},
+      "topics": [
+       "energy/data centers",
+       "AGI/transformative"
+      ],
+      "model": "openai/gpt-6.1-sol",
+      "assessed_at": "2026-12-02T10:06:29.333153+00:00",
+      "generation_id": "gen-1796205985-mIQhnaUuQfeLZffINgWU"
+     }
+    }
+   }
   }
  ],
  "history": [
@@ -14635,7 +15032,7 @@
     "china_race": 3.0,
     "regulation": 2.0
    },
-   "n_statements": 141,
+   "n_statements": 142,
    "status": "complete",
    "kind": "reconstructed"
   },
@@ -14648,7 +15045,7 @@
     "china_race": 3.0,
     "regulation": 2.0
    },
-   "n_statements": 141,
+   "n_statements": 143,
    "status": "complete",
    "kind": "reconstructed"
   },
@@ -14656,12 +15053,12 @@
    "date": "2026-10-31",
    "scores": {
     "ai_overall": 3.0,
-    "agi_pilled": 2.0,
+    "agi_pilled": 2.5,
     "x_risk": 1.5,
     "china_race": 3.0,
     "regulation": 2.0
    },
-   "n_statements": 151,
+   "n_statements": 155,
    "status": "complete",
    "kind": "reconstructed"
   },
@@ -14794,7 +15191,54 @@
    "n_statements": 186,
    "status": "complete",
    "kind": "observed"
+  },
+  {
+   "date": "2026-11-30",
+   "scores": {
+    "ai_overall": 3.0,
+    "agi_pilled": 2.5,
+    "x_risk": 1.5,
+    "china_race": 3.0,
+    "regulation": 2.0
+   },
+   "n_statements": 156,
+   "status": "complete",
+   "kind": "reconstructed"
+  },
+  {
+   "date": "2026-12-02",
+   "scores": {
+    "ai_overall": 3.0,
+    "agi_pilled": 2.5,
+    "x_risk": 3.0,
+    "china_race": 3.0,
+    "regulation": 2.0
+   },
+   "n_statements": 191,
+   "status": "complete",
+   "kind": "observed"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "id": "energy",
+   "date": "2026-12-02",
+   "dimension": "agi_pilled",
+   "old": 2.0,
+   "new": 2.5,
+   "kind": "small",
+   "cause": "evidence or assessment changed",
+   "sids": [
+    "s191",
+    "s178",
+    "s190",
+    "s188",
+    "s77",
+    "s93",
+    "s102",
+    "s104",
+    "s125"
+   ]
+  }
+ ]
 }
